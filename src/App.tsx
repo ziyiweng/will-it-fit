@@ -22,7 +22,7 @@ function App() {
   return (
     <div className="app">
       <header className="app-header">
-        <h1>Room Designer</h1>
+        <h1>Will It Fit?</h1>
         {studioOpen && (
           <button type="button" className="button button--secondary" onClick={() => setStudio(false)}>
             Back to room
