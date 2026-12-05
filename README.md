@@ -149,5 +149,5 @@ src/
 
 ## 👥 Team
 
-Built by **Team 10** in the Code Ada program at UIUC (2026): Ziyi Weng, Guo Cen, and Sisi Song.
+Built by **Team 10** in the Code Ada program at UIUC (2026): Guo Cen, Yoyo Lu, Sisi Song, and Ziyi Weng.
 This repository is a fork of [`uiuc-2026-code-ada-team10/will-it-fit`](https://github.com/uiuc-2026-code-ada-team10/will-it-fit).
